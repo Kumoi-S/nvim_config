@@ -10,6 +10,9 @@ return {
           },
         },
       },
+      notifier = {
+        timeout = 5000,
+      },
     },
   },
 }
